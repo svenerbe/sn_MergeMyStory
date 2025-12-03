@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="MergeMyStory - Table x_merge_my_story_ma">1827cd5e83ad72106ee353b6feaad346</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>MergeMyStory - Table x_merge_my_story_maps</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1513203_mergem_0_mergemystory_table_x_merge_my_story_map</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1513203_mergem_0.mergemystory_table_x_merge_my_story_map_user</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-03 11:32:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dc27cd5e83ad72106ee353b6feaad35a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>MergeMyStory - Table x_merge_my_story_maps</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="MergeMyStory" source="x_1513203_mergem_0">9a03491683ad72106ee353b6feaad3de</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="MergeMyStory">9a03491683ad72106ee353b6feaad3de</sys_scope>
+        <sys_update_name>sys_app_module_dc27cd5e83ad72106ee353b6feaad35a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-03 11:32:25</sys_updated_on>
+        <timeline_page/>
+        <title>MergeMyStory - Table x_merge_my_story_maps</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>
