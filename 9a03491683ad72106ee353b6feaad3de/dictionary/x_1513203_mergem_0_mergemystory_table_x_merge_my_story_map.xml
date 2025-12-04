@@ -1,3 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element db_object_id="3c07495e83ad72106ee353b6feaad3db" label="MergeMyStory - Table x_merge_my_story_map" max_length="40" name="x_1513203_mergem_0_mergemystory_table_x_merge_my_story_map" type="collection"/>
+    <element db_object_id="3c07495e83ad72106ee353b6feaad3db" label="MergeMyStory" max_length="40" name="x_1513203_mergem_0_mergemystory_table_x_merge_my_story_map" type="collection">
+        <element choice="3" label="Type" max_length="40" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="update_set" sequence="0" value="update_set"/>
+                <element inactive_on_update="false" label="scope" sequence="1" value="scope"/>
+                <element inactive_on_update="false" label="other" sequence="2" value="other"/>
+            </choice>
+        </element>
+        <element label="Update Set" max_length="32" name="update_set" reference="sys_update_set" type="reference"/>
+        <element label="Application" max_length="32" name="application" reference="sys_scope" type="reference"/>
+        <element label="Notes" max_length="4000" name="notes" type="string"/>
+        <element label="Story" mandatory="true" max_length="32" name="story" reference="rm_story" type="reference"/>
+        <index name="index">
+            <element name="application"/>
+        </index>
+        <index name="index2">
+            <element name="story"/>
+        </index>
+        <index name="index3">
+            <element name="update_set"/>
+        </index>
+    </element>
 </database>

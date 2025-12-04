@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_documentation element="" label="MergeMyStory - Table x_merge_my_story_map" language="en" table="x_1513203_mergem_0_mergemystory_table_x_merge_my_story_map">
+    <sys_documentation element="" label="MergeMyStory" language="en" table="x_1513203_mergem_0_mergemystory_table_x_merge_my_story_map">
         <sys_documentation action="INSERT_OR_UPDATE">
             <element/>
             <help/>
             <hint/>
-            <label>MergeMyStory - Table x_merge_my_story_map</label>
+            <label>MergeMyStory</label>
             <language>en</language>
             <name>x_1513203_mergem_0_mergemystory_table_x_merge_my_story_map</name>
-            <plural>MergeMyStory - Table x_merge_my_story_maps</plural>
+            <plural>MergeMyStories</plural>
             <sys_class_name>sys_documentation</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2025-12-03 11:32:27</sys_created_on>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_name>MergeMyStory - Table x_merge_my_story_map</sys_name>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_name>MergeMyStory</sys_name>
             <sys_package display_value="MergeMyStory" source="x_1513203_mergem_0">9a03491683ad72106ee353b6feaad3de</sys_package>
             <sys_policy/>
             <sys_scope display_value="MergeMyStory">9a03491683ad72106ee353b6feaad3de</sys_scope>
             <sys_update_name>sys_documentation_x_1513203_mergem_0_mergemystory_table_x_merge_my_story_map__en</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-12-03 11:32:27</sys_updated_on>
+            <sys_updated_on>2025-12-04 07:57:17</sys_updated_on>
             <url/>
             <url_target/>
         </sys_documentation>

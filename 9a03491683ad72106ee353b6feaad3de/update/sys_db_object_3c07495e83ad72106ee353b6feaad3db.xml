@@ -12,7 +12,7 @@
         <filter_extension/>
         <is_df_table>false</is_df_table>
         <is_extendable>false</is_extendable>
-        <label>MergeMyStory - Table x_merge_my_story_map</label>
+        <label>MergeMyStory</label>
         <live_feed_enabled>false</live_feed_enabled>
         <name>x_1513203_mergem_0_mergemystory_table_x_merge_my_story_map</name>
         <number_ref/>
@@ -24,14 +24,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-12-03 11:32:25</sys_created_on>
         <sys_id>3c07495e83ad72106ee353b6feaad3db</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name>MergeMyStory - Table x_merge_my_story_map</sys_name>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>MergeMyStory</sys_name>
         <sys_package display_value="MergeMyStory" source="x_1513203_mergem_0">9a03491683ad72106ee353b6feaad3de</sys_package>
         <sys_policy/>
         <sys_scope display_value="MergeMyStory">9a03491683ad72106ee353b6feaad3de</sys_scope>
         <sys_update_name>sys_db_object_3c07495e83ad72106ee353b6feaad3db</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-12-03 11:32:25</sys_updated_on>
+        <sys_updated_on>2025-12-04 07:57:17</sys_updated_on>
         <update_access>false</update_access>
         <user_role display_value="x_1513203_mergem_0.mergemystory_table_x_merge_my_story_map_user" name="x_1513203_mergem_0.mergemystory_table_x_merge_my_story_map_user">5827cd5e83ad72106ee353b6feaad336</user_role>
         <ws_access>true</ws_access>

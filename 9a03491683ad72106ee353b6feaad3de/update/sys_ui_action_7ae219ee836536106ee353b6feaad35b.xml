@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name>Create Link Update Set (MergeMyStory)</action_name>
+        <active>false</active>
+        <client>false</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>gs.hasRole('admin')</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Create &amp; Link Update Set</name>
+        <onclick/>
+        <order>200</order>
+        <script><![CDATA[(function() {
+
+    // --- 1. Create Update Set ---
+    var us = new GlideRecord('sys_update_set');
+    us.initialize();
+    us.name = 'US - ' + current.number + ' - ' + current.short_description;
+    us.description = 'Created from Story ' + current.number +
+        '\\nStory URL: ' + gs.getProperty('glide.servlet.uri') +
+        'rm_story.do?sys_id=' + current.sys_id;
+    us.update();
+
+    // --- 2. Create MergeMyStory mapping record ---
+    var map = new GlideRecord('x_1513203_mergem_0_mergemystory_table_x_merge_my_story_map');
+    map.initialize();
+    map.story = current.sys_id;
+    map.update_set = us.sys_id;
+    map.type = 'update_set';
+    map.notes = 'Auto-created from MergeMyStory UI action';
+    map.insert();
+
+    // --- 3. Feedback + redirect ---
+    gs.addInfoMessage('Update Set "' + us.name + '" created and linked to story (MergeMyStory).');
+    action.setRedirectURL(us);
+
+})();]]></script>
+        <show_insert>true</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-04 07:05:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7ae219ee836536106ee353b6feaad35b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Create &amp; Link Update Set</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="MergeMyStory" source="x_1513203_mergem_0">9a03491683ad72106ee353b6feaad3de</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="MergeMyStory">9a03491683ad72106ee353b6feaad3de</sys_scope>
+        <sys_update_name>sys_ui_action_7ae219ee836536106ee353b6feaad35b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-04 07:40:22</sys_updated_on>
+        <table>rm_story</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>
